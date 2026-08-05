@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grovemade - The Desk Shelf System</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <script src="./js/slider.js" defer></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <ul class="navbar__menu">
+                    <li><a href="#shop">SHOP</a></li>
+                    <li><a href="#explore">EXPLORE</a></li>
+                </ul>
+                <div class="navbar__logo">
+                    <img src="./images/logo/logo.svg" alt="Grovemade Logo">
+                </div>
+                <div class="navbar__cart">
+                    <a href="#cart">
+                        MY CART
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero__background">
+            <img src="images/fon/Rectangle.svg" alt="Desk Setup">
+        </div>
+        <div class="hero__content">
+            <h1 class="hero__title">The Desk Shelf System</h1>
+            <p class="hero__subtitle">Designed and made in the USA</p>
+            <a href="#learn-more" class="hero__link">LEARN MORE</a>
+        </div>
+    </section>
+
+    <!-- Design Inspires Section -->
+    <section class="design-inspires">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-header__title">Design Inspires</h2>
+                <p class="section-header__subtitle">See how a desk is where you get your work done</p>
+                <a href="#get-inspired" class="section-header__link">GET INSPIRED</a>
+            </div>
+
+            <div class="category-cards">
+                <div class="category-card">
+                    <div class="category-card__image">
+                        <img src="images/card/1/Rectangle.svg" alt="Desk Pads">
+                    </div>
+                    <div class="category-card__content">
+                        <h3 class="category-card__title">Desk Pads</h3>
+                        <a href="#desk-pads" class="category-card__link">LEARN MORE</a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-card__image">
+                        <img src="images/card/1/Rectangle1.svg" alt="Laptop Stands">
+                    </div>
+                    <div class="category-card__content">
+                        <h3 class="category-card__title">Laptop Stands</h3>
+                        <a href="#laptop-stands" class="category-card__link">LEARN MORE</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-header__title">Featured Products</h2>
+                <p class="section-header__subtitle">The latest designs and news from our shop</p>
+                <div class="section-header__dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+            </div>
+
+            <div class="product-slider">
+                <button class="product-slider__arrow product-slider__arrow--prev" aria-label="Previous slide">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                
+                <div class="product-slider__wrapper">
+                    <div class="product-slider__track">
+                        <!-- Слайд 1 -->
+                        <div class="product-card">
+                            <div class="product-card__image">
+                                <img src="images/card/1/Rectangle2.svg" alt="Maple Charging Stand">
+                            </div>
+                            <div class="product-card__content">
+                                <h3 class="product-card__title">Maple Charging Stand</h3>
+                                <p class="product-card__price">$95.00</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <div class="product-card__image">
+                                <img src="images/card/1/Rectangle3.svg" alt="Walnut Laptop Stand">
+                            </div>
+                            <div class="product-card__content">
+                                <h3 class="product-card__title">Walnut Laptop Stand</h3>
+                                <p class="product-card__price">$125.00</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <div class="product-card__image">
+                                <img src="images/card/1/Rectangle4.svg" alt="iPad Stand">
+                            </div>
+                            <div class="product-card__content">
+                                <h3 class="product-card__title">iPad Stand</h3>
+                                <p class="product-card__price">$85.00</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <div class="product-card__image">
+                                <img src="images/card/1/Rectangle5.svg" alt="Monitor Stand">
+                            </div>
+                            <div class="product-card__content">
+                                <h3 class="product-card__title">Monitor Stand</h3>
+                                <p class="product-card__price">$195.00</p>
+                            </div>
+                        </div>
+
+                        <!-- Слайд 2 -->
+                        <div class="product-card">
+                            <div class="product-card__image">
+                                <img src="images/card/1/Rectangle.svg" alt="Desk Pad">
+                            </div>
+                            <div class="product-card__content">
+                                <h3 class="product-card__title">Desk Pad</h3>
+                                <p class="product-card__price">$75.00</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <div class="product-card__image">
+                                <img src="images/card/1/Rectangle1.svg" alt="Pen Holder">
+                            </div>
+                            <div class="product-card__content">
+                                <h3 class="product-card__title">Pen Holder</h3>
+                                <p class="product-card__price">$45.00</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <div class="product-card__image">
+                                <img src="images/card/1/Rectangle2.svg" alt="Maple Charging Stand">
+                            </div>
+                            <div class="product-card__content">
+                                <h3 class="product-card__title">Maple Charging Stand</h3>
+                                <p class="product-card__price">$95.00</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <div class="product-card__image">
+                                <img src="images/card/1/Rectangle3.svg" alt="Walnut Laptop Stand">
+                            </div>
+                            <div class="product-card__content">
+                                <h3 class="product-card__title">Walnut Laptop Stand</h3>
+                                <p class="product-card__price">$125.00</p>
+                            </div>
+                        </div>
+
+                        <!-- Слайд 3 -->
+                        <div class="product-card">
+                            <div class="product-card__image">
+                                <img src="images/card/1/Rectangle4.svg" alt="iPad Stand">
+                            </div>
+                            <div class="product-card__content">
+                                <h3 class="product-card__title">iPad Stand</h3>
+                                <p class="product-card__price">$85.00</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <div class="product-card__image">
+                                <img src="images/card/1/Rectangle5.svg" alt="Monitor Stand">
+                            </div>
+                            <div class="product-card__content">
+                                <h3 class="product-card__title">Monitor Stand</h3>
+                                <p class="product-card__price">$195.00</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <div class="product-card__image">
+                                <img src="images/card/1/Rectangle.svg" alt="Desk Pad">
+                            </div>
+                            <div class="product-card__content">
+                                <h3 class="product-card__title">Desk Pad</h3>
+                                <p class="product-card__price">$75.00</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <div class="product-card__image">
+                                <img src="images/card/1/Rectangle1.svg" alt="Pen Holder">
+                            </div>
+                            <div class="product-card__content">
+                                <h3 class="product-card__title">Pen Holder</h3>
+                                <p class="product-card__price">$45.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="product-slider__arrow product-slider__arrow--next" aria-label="Next slide">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Home Office Inspiration Section -->
+    <section class="office-inspiration">
+        <div class="office-inspiration__background">
+            <img src="images/fon/Rectangle1.svg" alt="Home Office">
+        </div>
+        <div class="office-inspiration__content">
+            <h2 class="office-inspiration__title">Home Office Inspiration</h2>
+            <p class="office-inspiration__subtitle">Working at your home office is no more drudgery-we envision each to be beautiful yet</p>
+            <a href="#learn-more" class="office-inspiration__link">LEARN MORE</a>
+        </div>
+    </section>
+
+    <!-- Made The Hard Way Section -->
+    <section class="made-hard-way">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-header__title">Made The Hard Way</h2>
+                <p class="section-header__subtitle">Our signature craftsmanship has been honed over a decade of manufacturing innovation here in Portland, Oregon. We combine the skills of our small in-house team with the collective strength of collaborators throughout the US to deliver quality products worth investing in.</p>
+            </div>
+            <div class="made-hard-way__image">
+                <img src="images/card/2/image 1.svg" alt="Our Workshop">
+            </div>
+        </div>
+    </section>
+
+    <!-- Make Work Meaningful Section -->
+    <section class="make-work-meaningful">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-header__title">Make Work Meaningful</h2>
+                <p class="section-header__subtitle">We're here because we believe that your work deserves the best. A team that loves working together is the magic that makes it all happen.</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle.svg" alt="Team member 1">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-1.svg" alt="Team member 2">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-2.svg" alt="Team member 3">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-3.svg" alt="Team member 4">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-4.svg" alt="Team member 5">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-5.svg" alt="Team member 6">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-6.svg" alt="Team member 7">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-7.svg" alt="Team member 8">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-8.svg" alt="Team member 9">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-9.svg" alt="Team member 10">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-10.svg" alt="Team member 11">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-11.svg" alt="Team member 12">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-12.svg" alt="Team member 13">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-13.svg" alt="Team member 14">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-14.svg" alt="Team member 15">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-15.svg" alt="Team member 16">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-16.svg" alt="Team member 17">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-17.svg" alt="Team member 18">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-18.svg" alt="Team member 19">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-19.svg" alt="Team member 20">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-20.svg" alt="Team member 21">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-21.svg" alt="Team member 22">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-22.svg" alt="Team member 23">
+                </div>
+                <div class="team-grid__item">
+                    <img src="images/card/3/Rectangle-23.svg" alt="Team member 24">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Us Section -->
+    <section class="join-us">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-header__title">We Hope You'll Join Us</h2>
+                <a href="#story" class="section-header__link">READ MORE ABOUT OUR STORY</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Design Inspires Section -->
+    <section class="final-design-inspires">
+        <div class="container">
+            <div class="final-design-inspires__content">
+                <div class="final-design-inspires__icon">
+                    <img src="images/logo/Rectangle.svg" alt="Leaf Icon">
+                </div>
+                <h2 class="final-design-inspires__title">Design Inspires</h2>
+                <p class="final-design-inspires__subtitle">Build your dream workspace, so you can get your best work done.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__main">
+                <div class="footer__nav">
+                    <div class="footer__column">
+                        <ul class="footer__menu">
+                            <li><a href="#shop">Shop</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#journal">Journal</a></li>
+                            <li><a href="#support">Support</a></li>
+                            <li><a href="#covid">COVID-19 Info</a></li>
+                            <li><a href="#order-status">Order Status</a></li>
+                            <li><a href="#corporate">Corporate Sales</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer__column footer__newsletter">
+                        <h3 class="footer__newsletter-title">Newsletter Signup</h3>
+                        <p class="footer__newsletter-text">Sign up to our Newsletter to hear about new product releases, learn about our design process, and everything else going on behind the scenes at Grovemade.</p>
+                        <form class="footer__form">
+                            <input type="email" class="footer__input" placeholder="Email Address" required>
+                            <button type="submit" class="footer__submit">
+                                <span>GO</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy;2020 Grovemade</p>
+                <div class="footer__links">
+                    <a href="#terms">Terms & Conditions</a>
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#site">Site by Department</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
